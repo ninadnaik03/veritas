@@ -1,0 +1,8 @@
+{
+  "dataset_sha256": "f5f1ecb760118b28977e48246f7467b83d00499cafcdb2af5bc3b949f35c37d3",
+  "macro_f1": 0.8841955430190724,
+  "false_support_rate": 0.0,
+  "retrieval_recall_at_k": 1.0,
+  "metamorphic_pass_rate": 1.0,
+  "repeatable": true
+}

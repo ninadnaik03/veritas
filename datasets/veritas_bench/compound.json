@@ -1,0 +1,22 @@
+[
+  {"id":"c1","response":"Acme reported revenue of 12 million euros in 2025, grew by 18%, and opened an office in Japan.","gold":["Acme reported revenue of 12 million euros in 2025","Acme grew by 18%","Acme opened an office in Japan"]},
+  {"id":"c2","response":"Orion launched the Atlas product in 2023, and closed its Berlin office in 2024.","gold":["Orion launched the Atlas product in 2023","Orion closed its Berlin office in 2024"]},
+  {"id":"c3","response":"Project Delta measured 40 participants in 2022, recruited 10 more in 2023, and published results in 2024.","gold":["Project Delta measured 40 participants in 2022","Project Delta recruited 10 more in 2023","Project Delta published results in 2024"]},
+  {"id":"c4","response":"The device weighs 2 kg, uses a 5000 mAh battery, and launched in 2021.","gold":["The device weighs 2 kg","The device uses a 5000 mAh battery","The device launched in 2021"]},
+  {"id":"c5","response":"Hello. Acme increased revenue by 8% in 2025, and reduced costs by 3%.","gold":["Acme increased revenue by 8% in 2025","Acme reduced costs by 3%"]},
+  {"id":"c6","response":"Helios reported revenue of 12 million euros and profit of 3 million euros in 2024.","gold":["Helios reported revenue of 12 million euros","Helios profit of 3 million euros in 2024"]},
+  {"id":"c7","response":"The clinic recruited 40 patients in 2021 and published findings in 2023.","gold":["The clinic recruited 40 patients in 2021","The clinic published findings in 2023"]},
+  {"id":"c8","response":"The council did not approve the permit in 2022, and it closed the hearing in 2023.","gold":["The council did not approve the permit in 2022","The council closed the hearing in 2023"]},
+  {"id":"c9","response":"Atlas measured 50 kg in March 2024, then reported 45 kg in April 2024.","gold":["Atlas measured 50 kg in March 2024","Atlas reported 45 kg in April 2024"]},
+  {"id":"c10","response":"The laboratory reported 18 samples in 2020, 21 samples in 2021, and 23 samples in 2022.","gold":["The laboratory reported 18 samples in 2020","The laboratory 21 samples in 2021","The laboratory 23 samples in 2022"]},
+  {"id":"c11","response":"Orion opened a Berlin office, but the company did not open a Rome office.","gold":["Orion opened a Berlin office","Orion did not open a Rome office"]},
+  {"id":"c12","response":"The device uses 8 GB memory and weighs 2 kg.","gold":["The device uses 8 GB memory","The device weighs 2 kg"]},
+  {"id":"c13","response":"In 2025, Project Vega reported 12 failures, while Project Nova reported 4 failures.","gold":["In 2025, Project Vega reported 12 failures","Project Nova reported 4 failures"]},
+  {"id":"c14","response":"Aster published the report in 2019. It revised the report in 2021.","gold":["Aster published the report in 2019","It revised the report in 2021"]},
+  {"id":"c15","response":"The regulator approved the product only for adults in 2024.","gold":["The regulator approved the product only for adults in 2024"]},
+  {"id":"c16","response":"The system processed 70 requests per second but dropped 5 requests per second during the test.","gold":["The system processed 70 requests per second","The system dropped 5 requests per second during the test"]},
+  {"id":"c17","response":"According to [source:annual], Acme reported revenue of 9 million euros in 2025 and opened a Paris office.","gold":["According to [source:annual], Acme reported revenue of 9 million euros in 2025","Acme opened a Paris office"]},
+  {"id":"c18","response":"The trial included 120 volunteers; 15 withdrew before the final visit.","gold":["The trial included 120 volunteers","15 withdrew before the final visit"]},
+  {"id":"c19","response":"The spacecraft launched in 2020, although its instrument began recording data in 2021.","gold":["The spacecraft launched in 2020","its instrument began recording data in 2021"]},
+  {"id":"c20","response":"Perhaps the result is promising. Beacon increased output by 7% in 2023.","gold":["Beacon increased output by 7% in 2023"]}
+]

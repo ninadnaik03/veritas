@@ -1,0 +1,203 @@
+{
+  "cases": 6,
+  "gold_claims": 13,
+  "predicted_claims": 13,
+  "claim_precision": 1.0,
+  "claim_recall": 1.0,
+  "claim_f1": 1.0,
+  "correct_verdicts_over_all_gold_claims": 12,
+  "verdict_accuracy_over_all_gold_claims": 0.9230769230769231,
+  "offsets_valid": true,
+  "evidence_spans_valid": true,
+  "rows": [
+    {
+      "id": "e1",
+      "gold": {
+        "acme reported revenue of 12 million euros in 2025": "SUPPORTED",
+        "acme grew by 18%": "CONTRADICTED",
+        "acme opened an office in japan": "INSUFFICIENT"
+      },
+      "predictions": {
+        "acme reported revenue of 12 million euros in 2025": {
+          "verdict": "SUPPORTED",
+          "reason_code": "SUPPORTING_EVIDENCE",
+          "evidence_sources": [
+            "annual",
+            "annual"
+          ]
+        },
+        "acme grew by 18%": {
+          "verdict": "CONTRADICTED",
+          "reason_code": "CONTRADICTORY_EVIDENCE",
+          "evidence_sources": [
+            "annual",
+            "annual"
+          ]
+        },
+        "acme opened an office in japan": {
+          "verdict": "INSUFFICIENT",
+          "reason_code": "WEAK_OR_MISSING_EVIDENCE",
+          "evidence_sources": [
+            "annual",
+            "annual"
+          ]
+        }
+      },
+      "offsets_valid": true,
+      "evidence_spans_valid": true,
+      "serialized_json": true,
+      "result_hash": "2e087210edde405dc26b22800f2679821a2c5bf8708c4b55d6b5077de7b5effc"
+    },
+    {
+      "id": "e2",
+      "gold": {
+        "the device weighs 2 kg": "SUPPORTED",
+        "the device uses a 5000 mah battery": "CONTRADICTED",
+        "the device launched in 2021": "INSUFFICIENT"
+      },
+      "predictions": {
+        "the device weighs 2 kg": {
+          "verdict": "SUPPORTED",
+          "reason_code": "SUPPORTING_EVIDENCE",
+          "evidence_sources": [
+            "spec",
+            "spec",
+            "spec"
+          ]
+        },
+        "the device uses a 5000 mah battery": {
+          "verdict": "CONTRADICTED",
+          "reason_code": "CONTRADICTORY_EVIDENCE",
+          "evidence_sources": [
+            "spec",
+            "spec",
+            "spec"
+          ]
+        },
+        "the device launched in 2021": {
+          "verdict": "INSUFFICIENT",
+          "reason_code": "WEAK_OR_MISSING_EVIDENCE",
+          "evidence_sources": [
+            "spec",
+            "spec",
+            "spec"
+          ]
+        }
+      },
+      "offsets_valid": true,
+      "evidence_spans_valid": true,
+      "serialized_json": true,
+      "result_hash": "24357ef3586a74a45a814e714c016f19f27202e6659296995385c5c046e1a779"
+    },
+    {
+      "id": "e3",
+      "gold": {
+        "orion launched the atlas product in 2023": "SUPPORTED",
+        "orion closed its berlin office in 2024": "SUPPORTED"
+      },
+      "predictions": {
+        "orion launched the atlas product in 2023": {
+          "verdict": "SUPPORTED",
+          "reason_code": "SUPPORTING_EVIDENCE",
+          "evidence_sources": [
+            "history",
+            "history"
+          ]
+        },
+        "orion closed its berlin office in 2024": {
+          "verdict": "SUPPORTED",
+          "reason_code": "SUPPORTING_EVIDENCE",
+          "evidence_sources": [
+            "history",
+            "history"
+          ]
+        }
+      },
+      "offsets_valid": true,
+      "evidence_spans_valid": true,
+      "serialized_json": true,
+      "result_hash": "909a7849b40c4b3c2606c619b46e217675626234504bb6c959d6f07aadbd5d9a"
+    },
+    {
+      "id": "e4",
+      "gold": {
+        "project delta measured 40 participants in 2022": "SUPPORTED",
+        "project delta recruited 10 more in 2023": "SUPPORTED",
+        "project delta published results in 2024": "CONTRADICTED"
+      },
+      "predictions": {
+        "project delta measured 40 participants in 2022": {
+          "verdict": "INSUFFICIENT",
+          "reason_code": "CONFLICTING_EVIDENCE",
+          "evidence_sources": [
+            "trial",
+            "trial",
+            "trial"
+          ]
+        },
+        "project delta recruited 10 more in 2023": {
+          "verdict": "SUPPORTED",
+          "reason_code": "SUPPORTING_EVIDENCE",
+          "evidence_sources": [
+            "trial",
+            "trial",
+            "trial"
+          ]
+        },
+        "project delta published results in 2024": {
+          "verdict": "CONTRADICTED",
+          "reason_code": "CONTRADICTORY_EVIDENCE",
+          "evidence_sources": [
+            "trial",
+            "trial",
+            "trial"
+          ]
+        }
+      },
+      "offsets_valid": true,
+      "evidence_spans_valid": true,
+      "serialized_json": true,
+      "result_hash": "8ce42023bc8ee3d635ecf6ae3aa892b83fa872d922a507e3f4dd249ce25fa4a3"
+    },
+    {
+      "id": "e5",
+      "gold": {
+        "beacon reported revenue of 8 million euros in 2024": "INSUFFICIENT"
+      },
+      "predictions": {
+        "beacon reported revenue of 8 million euros in 2024": {
+          "verdict": "INSUFFICIENT",
+          "reason_code": "CONFLICTING_EVIDENCE",
+          "evidence_sources": [
+            "draft",
+            "revised"
+          ]
+        }
+      },
+      "offsets_valid": true,
+      "evidence_spans_valid": true,
+      "serialized_json": true,
+      "result_hash": "8587dc9901253f3dcfaff8867d2df7719c714904c421d148e3bf437e74d8a22a"
+    },
+    {
+      "id": "e6",
+      "gold": {
+        "orion did not open a rome office in 2024": "CONTRADICTED"
+      },
+      "predictions": {
+        "orion did not open a rome office in 2024": {
+          "verdict": "CONTRADICTED",
+          "reason_code": "CONTRADICTORY_EVIDENCE",
+          "evidence_sources": [
+            "notice"
+          ]
+        }
+      },
+      "offsets_valid": true,
+      "evidence_spans_valid": true,
+      "serialized_json": true,
+      "result_hash": "c1de55cb97c5f722ffd3bc37b54c2e0254abf2a77436920191b1fbf4b49a865e"
+    }
+  ],
+  "annotation": "author-created, no independent human review; exact normalized claim matching"
+}

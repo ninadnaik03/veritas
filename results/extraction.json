@@ -1,0 +1,412 @@
+{
+  "cases": 20,
+  "gold_claims": 42,
+  "predicted_claims": 38,
+  "precision": 0.631578947368421,
+  "recall": 0.5714285714285714,
+  "f1": 0.6,
+  "missed_claims": 18,
+  "spurious_claims": 14,
+  "offsets_valid": true,
+  "details": [
+    {
+      "id": "c1",
+      "predicted": [
+        "acme grew by 18%",
+        "acme opened an office in japan",
+        "acme reported revenue of 12 million euros in 2025"
+      ],
+      "gold": [
+        "acme grew by 18%",
+        "acme opened an office in japan",
+        "acme reported revenue of 12 million euros in 2025"
+      ],
+      "matched": 3,
+      "missed": [],
+      "spurious": [],
+      "offsets_valid": true,
+      "warnings": [
+        "SUBJECT_INFERRED"
+      ]
+    },
+    {
+      "id": "c2",
+      "predicted": [
+        "orion closed its berlin office in 2024",
+        "orion launched the atlas product in 2023"
+      ],
+      "gold": [
+        "orion closed its berlin office in 2024",
+        "orion launched the atlas product in 2023"
+      ],
+      "matched": 2,
+      "missed": [],
+      "spurious": [],
+      "offsets_valid": true,
+      "warnings": [
+        "SUBJECT_INFERRED"
+      ]
+    },
+    {
+      "id": "c3",
+      "predicted": [
+        "project delta measured 40 participants in 2022",
+        "project delta published results in 2024",
+        "project delta recruited 10 more in 2023"
+      ],
+      "gold": [
+        "project delta measured 40 participants in 2022",
+        "project delta published results in 2024",
+        "project delta recruited 10 more in 2023"
+      ],
+      "matched": 3,
+      "missed": [],
+      "spurious": [],
+      "offsets_valid": true,
+      "warnings": [
+        "SUBJECT_INFERRED"
+      ]
+    },
+    {
+      "id": "c4",
+      "predicted": [
+        "the device launched in 2021",
+        "the device uses a 5000 mah battery",
+        "the device weighs 2 kg"
+      ],
+      "gold": [
+        "the device launched in 2021",
+        "the device uses a 5000 mah battery",
+        "the device weighs 2 kg"
+      ],
+      "matched": 3,
+      "missed": [],
+      "spurious": [],
+      "offsets_valid": true,
+      "warnings": [
+        "SUBJECT_INFERRED"
+      ]
+    },
+    {
+      "id": "c5",
+      "predicted": [
+        "acme increased revenue by 8% in 2025",
+        "acme reduced costs by 3%"
+      ],
+      "gold": [
+        "acme increased revenue by 8% in 2025",
+        "acme reduced costs by 3%"
+      ],
+      "matched": 2,
+      "missed": [],
+      "spurious": [],
+      "offsets_valid": true,
+      "warnings": [
+        "SUBJECT_INFERRED"
+      ]
+    },
+    {
+      "id": "c6",
+      "predicted": [
+        "helios reported revenue of 12 million euros and profit of 3 million euros in 2024"
+      ],
+      "gold": [
+        "helios profit of 3 million euros in 2024",
+        "helios reported revenue of 12 million euros"
+      ],
+      "matched": 0,
+      "missed": [
+        "helios profit of 3 million euros in 2024",
+        "helios reported revenue of 12 million euros"
+      ],
+      "spurious": [
+        "helios reported revenue of 12 million euros and profit of 3 million euros in 2024"
+      ],
+      "offsets_valid": true,
+      "warnings": []
+    },
+    {
+      "id": "c7",
+      "predicted": [
+        "the clinic recruited 40 patients in 2021 and published findings in 2023"
+      ],
+      "gold": [
+        "the clinic published findings in 2023",
+        "the clinic recruited 40 patients in 2021"
+      ],
+      "matched": 0,
+      "missed": [
+        "the clinic published findings in 2023",
+        "the clinic recruited 40 patients in 2021"
+      ],
+      "spurious": [
+        "the clinic recruited 40 patients in 2021 and published findings in 2023"
+      ],
+      "offsets_valid": true,
+      "warnings": []
+    },
+    {
+      "id": "c8",
+      "predicted": [
+        "the council did not approve the permit in 2022",
+        "the council did not approve the permit in 2022, and it it closed the hearing in 2023"
+      ],
+      "gold": [
+        "the council closed the hearing in 2023",
+        "the council did not approve the permit in 2022"
+      ],
+      "matched": 1,
+      "missed": [
+        "the council closed the hearing in 2023"
+      ],
+      "spurious": [
+        "the council did not approve the permit in 2022, and it it closed the hearing in 2023"
+      ],
+      "offsets_valid": true,
+      "warnings": [
+        "SUBJECT_INFERRED"
+      ]
+    },
+    {
+      "id": "c9",
+      "predicted": [
+        "atlas measured 50 kg in march 2024",
+        "atlas then reported 45 kg in april 2024"
+      ],
+      "gold": [
+        "atlas measured 50 kg in march 2024",
+        "atlas reported 45 kg in april 2024"
+      ],
+      "matched": 1,
+      "missed": [
+        "atlas reported 45 kg in april 2024"
+      ],
+      "spurious": [
+        "atlas then reported 45 kg in april 2024"
+      ],
+      "offsets_valid": true,
+      "warnings": [
+        "SUBJECT_INFERRED"
+      ]
+    },
+    {
+      "id": "c10",
+      "predicted": [
+        "the laboratory 21 samples in 2021",
+        "the laboratory 23 samples in 2022",
+        "the laboratory reported 18 samples in 2020"
+      ],
+      "gold": [
+        "the laboratory 21 samples in 2021",
+        "the laboratory 23 samples in 2022",
+        "the laboratory reported 18 samples in 2020"
+      ],
+      "matched": 3,
+      "missed": [],
+      "spurious": [],
+      "offsets_valid": true,
+      "warnings": [
+        "SUBJECT_INFERRED"
+      ]
+    },
+    {
+      "id": "c11",
+      "predicted": [
+        "orion but the company did not open a rome office",
+        "orion opened a berlin office"
+      ],
+      "gold": [
+        "orion did not open a rome office",
+        "orion opened a berlin office"
+      ],
+      "matched": 1,
+      "missed": [
+        "orion did not open a rome office"
+      ],
+      "spurious": [
+        "orion but the company did not open a rome office"
+      ],
+      "offsets_valid": true,
+      "warnings": [
+        "SUBJECT_INFERRED"
+      ]
+    },
+    {
+      "id": "c12",
+      "predicted": [
+        "the device uses 8 gb memory and weighs 2 kg"
+      ],
+      "gold": [
+        "the device uses 8 gb memory",
+        "the device weighs 2 kg"
+      ],
+      "matched": 0,
+      "missed": [
+        "the device uses 8 gb memory",
+        "the device weighs 2 kg"
+      ],
+      "spurious": [
+        "the device uses 8 gb memory and weighs 2 kg"
+      ],
+      "offsets_valid": true,
+      "warnings": []
+    },
+    {
+      "id": "c13",
+      "predicted": [
+        "in 2025, project vega while project nova reported 4 failures",
+        "project vega reported 12 failures"
+      ],
+      "gold": [
+        "in 2025, project vega reported 12 failures",
+        "project nova reported 4 failures"
+      ],
+      "matched": 0,
+      "missed": [
+        "in 2025, project vega reported 12 failures",
+        "project nova reported 4 failures"
+      ],
+      "spurious": [
+        "in 2025, project vega while project nova reported 4 failures",
+        "project vega reported 12 failures"
+      ],
+      "offsets_valid": true,
+      "warnings": [
+        "SUBJECT_INFERRED"
+      ]
+    },
+    {
+      "id": "c14",
+      "predicted": [
+        "aster published the report in 2019",
+        "it revised the report in 2021"
+      ],
+      "gold": [
+        "aster published the report in 2019",
+        "it revised the report in 2021"
+      ],
+      "matched": 2,
+      "missed": [],
+      "spurious": [],
+      "offsets_valid": true,
+      "warnings": []
+    },
+    {
+      "id": "c15",
+      "predicted": [
+        "the regulator approved the product only for adults in 2024"
+      ],
+      "gold": [
+        "the regulator approved the product only for adults in 2024"
+      ],
+      "matched": 1,
+      "missed": [],
+      "spurious": [],
+      "offsets_valid": true,
+      "warnings": []
+    },
+    {
+      "id": "c16",
+      "predicted": [
+        "the system processed 70 requests per second but dropped 5 requests per second during the test"
+      ],
+      "gold": [
+        "the system dropped 5 requests per second during the test",
+        "the system processed 70 requests per second"
+      ],
+      "matched": 0,
+      "missed": [
+        "the system dropped 5 requests per second during the test",
+        "the system processed 70 requests per second"
+      ],
+      "spurious": [
+        "the system processed 70 requests per second but dropped 5 requests per second during the test"
+      ],
+      "offsets_valid": true,
+      "warnings": []
+    },
+    {
+      "id": "c17",
+      "predicted": [
+        "according to",
+        "according to , acme opened a paris office",
+        "acme reported revenue of 9 million euros in 2025"
+      ],
+      "gold": [
+        "according to [source:annual], acme reported revenue of 9 million euros in 2025",
+        "acme opened a paris office"
+      ],
+      "matched": 0,
+      "missed": [
+        "according to [source:annual], acme reported revenue of 9 million euros in 2025",
+        "acme opened a paris office"
+      ],
+      "spurious": [
+        "according to",
+        "according to , acme opened a paris office",
+        "acme reported revenue of 9 million euros in 2025"
+      ],
+      "offsets_valid": true,
+      "warnings": [
+        "SUBJECT_INFERRED"
+      ]
+    },
+    {
+      "id": "c18",
+      "predicted": [
+        "the trial included 120 volunteers; 15 withdrew before the final visit"
+      ],
+      "gold": [
+        "15 withdrew before the final visit",
+        "the trial included 120 volunteers"
+      ],
+      "matched": 0,
+      "missed": [
+        "15 withdrew before the final visit",
+        "the trial included 120 volunteers"
+      ],
+      "spurious": [
+        "the trial included 120 volunteers; 15 withdrew before the final visit"
+      ],
+      "offsets_valid": true,
+      "warnings": []
+    },
+    {
+      "id": "c19",
+      "predicted": [
+        "the spacecraft although its instrument began recording data in 2021",
+        "the spacecraft launched in 2020"
+      ],
+      "gold": [
+        "its instrument began recording data in 2021",
+        "the spacecraft launched in 2020"
+      ],
+      "matched": 1,
+      "missed": [
+        "its instrument began recording data in 2021"
+      ],
+      "spurious": [
+        "the spacecraft although its instrument began recording data in 2021"
+      ],
+      "offsets_valid": true,
+      "warnings": [
+        "SUBJECT_INFERRED"
+      ]
+    },
+    {
+      "id": "c20",
+      "predicted": [
+        "beacon increased output by 7% in 2023"
+      ],
+      "gold": [
+        "beacon increased output by 7% in 2023"
+      ],
+      "matched": 1,
+      "missed": [],
+      "spurious": [],
+      "offsets_valid": true,
+      "warnings": []
+    }
+  ],
+  "matching": "case-insensitive exact string after whitespace and terminal punctuation normalization"
+}

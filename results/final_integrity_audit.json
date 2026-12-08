@@ -1,0 +1,80 @@
+{
+  "original": {
+    "dataset_hash_verified": true,
+    "duplicates": 0,
+    "label_counts": {
+      "SUPPORTED": 50,
+      "CONTRADICTED": 50,
+      "INSUFFICIENT": 50
+    },
+    "experiments": {
+      "lexical_similarity": {
+        "count": 120,
+        "macro_f1": 0.16666666666666666,
+        "false_support_denominator": 80
+      },
+      "semantic_nli": {
+        "count": 120,
+        "macro_f1": 0.8841955430190724,
+        "false_support_denominator": 80
+      },
+      "hybrid_nli": {
+        "count": 120,
+        "macro_f1": 0.8841955430190724,
+        "false_support_denominator": 80
+      },
+      "full": {
+        "count": 120,
+        "macro_f1": 0.9502001266707149,
+        "false_support_denominator": 80
+      }
+    }
+  },
+  "confirmation": {
+    "dataset_hash_verified": true,
+    "duplicates": 0,
+    "label_counts": {
+      "SUPPORTED": 50,
+      "CONTRADICTED": 50,
+      "INSUFFICIENT": 50
+    },
+    "experiments": {
+      "lexical_similarity": {
+        "count": 150,
+        "macro_f1": 0.16666666666666666,
+        "false_support_denominator": 100
+      },
+      "semantic_nli": {
+        "count": 150,
+        "macro_f1": 0.873466810966811,
+        "false_support_denominator": 100
+      },
+      "hybrid_nli": {
+        "count": 150,
+        "macro_f1": 0.873466810966811,
+        "false_support_denominator": 100
+      },
+      "full": {
+        "count": 150,
+        "macro_f1": 0.8882242728465939,
+        "false_support_denominator": 100
+      }
+    }
+  },
+  "hardening": {
+    "dataset_hash_verified": true,
+    "duplicates": 0,
+    "label_counts": {
+      "SUPPORTED": 50,
+      "CONTRADICTED": 50,
+      "INSUFFICIENT": 50
+    },
+    "experiments": {
+      "full": {
+        "count": 150,
+        "macro_f1": 0.934609250398724,
+        "false_support_denominator": 100
+      }
+    }
+  }
+}

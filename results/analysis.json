@@ -1,0 +1,61 @@
+{
+  "bootstrap": {
+    "resamples": 500,
+    "unit": "scenario family",
+    "seed": 17,
+    "macro_f1_95pct": [
+      0.9166492358734932,
+      0.9834311001337861
+    ],
+    "false_support_95pct": [
+      0.0,
+      0.0
+    ]
+  },
+  "risk_coverage": [
+    {
+      "threshold": 0,
+      "coverage": 0.625,
+      "selective_risk": 0.013333333333333334,
+      "accepted": 75
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.625,
+      "selective_risk": 0.013333333333333334,
+      "accepted": 75
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.625,
+      "selective_risk": 0.013333333333333334,
+      "accepted": 75
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.6083333333333333,
+      "selective_risk": 0.0136986301369863,
+      "accepted": 73
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.5833333333333334,
+      "selective_risk": 0.0,
+      "accepted": 70
+    },
+    {
+      "threshold": 0.95,
+      "coverage": 0.5833333333333334,
+      "selective_risk": 0.0,
+      "accepted": 70
+    },
+    {
+      "threshold": 0.99,
+      "coverage": 0.175,
+      "selective_risk": 0.0,
+      "accepted": 21
+    }
+  ],
+  "retrieval_mrr": 1.0,
+  "caution": "NLI softmax scores are not calibrated correctness probabilities; risk-coverage is descriptive."
+}

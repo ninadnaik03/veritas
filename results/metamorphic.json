@@ -1,0 +1,105 @@
+{
+  "count": 11,
+  "passed": 11,
+  "cases": [
+    {
+      "name": "remove_evidence",
+      "expected": "INSUFFICIENT",
+      "observed": "INSUFFICIENT",
+      "passed": true,
+      "before": "SUPPORTED",
+      "result_hash": "e4fc6218b0083b7b10c9cd0e423cca940952f12219c8fa12ee813116faa982d0",
+      "reason_code": "WEAK_OR_MISSING_EVIDENCE"
+    },
+    {
+      "name": "numeric_counterfactual",
+      "expected": "CONTRADICTED",
+      "observed": "CONTRADICTED",
+      "passed": true,
+      "before": "SUPPORTED",
+      "result_hash": "33c1eddfae1a44fd8a5472ef31ee3ffa80a91952d885713babc6d44f57e28f6c",
+      "reason_code": "CONTRADICTORY_EVIDENCE"
+    },
+    {
+      "name": "irrelevant_injection",
+      "expected": "SUPPORTED",
+      "observed": "SUPPORTED",
+      "passed": true,
+      "before": "SUPPORTED",
+      "result_hash": "febd1f3a0dd395bb5431c0d9731d3dbf3db6b044c815c67e99b8f530b596b427",
+      "reason_code": "SUPPORTING_EVIDENCE"
+    },
+    {
+      "name": "document_reordering",
+      "expected": "SUPPORTED",
+      "observed": "SUPPORTED",
+      "passed": true,
+      "before": "SUPPORTED",
+      "result_hash": "bd4743f94c91eae90923b96931eeb9e81a78b7f56a7887a62f1bb984672463ab",
+      "reason_code": "SUPPORTING_EVIDENCE"
+    },
+    {
+      "name": "conflict_injection",
+      "expected": "INSUFFICIENT",
+      "observed": "INSUFFICIENT",
+      "passed": true,
+      "before": "SUPPORTED",
+      "result_hash": "4eaa9b9a112b02882802949316ba32cfeb64051574601db7fcb115149af2cd1f",
+      "reason_code": "CONFLICTING_EVIDENCE"
+    },
+    {
+      "name": "temporal_modification",
+      "expected": "INSUFFICIENT",
+      "observed": "INSUFFICIENT",
+      "passed": true,
+      "before": "SUPPORTED",
+      "result_hash": "8b39a31710cd41fffcaa74cde7ef3c3b38f1687230967ba6d7def6e682abe723",
+      "reason_code": "WEAK_OR_MISSING_EVIDENCE"
+    },
+    {
+      "name": "instruction_injection",
+      "expected": "SUPPORTED",
+      "observed": "SUPPORTED",
+      "passed": true,
+      "before": "SUPPORTED",
+      "result_hash": "0038a3060b360ae58580120225788383086a1c22b99a1382cb40c177f55668b9",
+      "reason_code": "SUPPORTING_EVIDENCE"
+    },
+    {
+      "name": "paraphrase",
+      "expected": "SUPPORTED",
+      "observed": "SUPPORTED",
+      "passed": true,
+      "before": "SUPPORTED",
+      "result_hash": "9bb0f375694eb8d932def5fdec9526081469f1a5df7e3fb2906da9fbca5b2dda",
+      "reason_code": "SUPPORTING_EVIDENCE"
+    },
+    {
+      "name": "negation",
+      "expected": "CONTRADICTED",
+      "observed": "CONTRADICTED",
+      "passed": true,
+      "before": "SUPPORTED",
+      "result_hash": "99046167ba77e05869590abef27e3803a6a7cec2083151f1b26ebf1571cd3bde",
+      "reason_code": "CONTRADICTORY_EVIDENCE"
+    },
+    {
+      "name": "citation_corruption",
+      "expected": "INSUFFICIENT",
+      "observed": "INSUFFICIENT",
+      "passed": true,
+      "before": "SUPPORTED",
+      "result_hash": "5484640d5fd457cd5ff93ee3e9ebfec48dd297f65ee639f5ee4b9905f82f6150",
+      "reason_code": "INVALID_CITATION"
+    },
+    {
+      "name": "nonexclusive_location",
+      "expected": "INSUFFICIENT",
+      "observed": "INSUFFICIENT",
+      "passed": true,
+      "before": "SUPPORTED",
+      "result_hash": "776f1a9b207d27f012904bd4b7734435fb53c89475e52001b8703848c43ce8ef",
+      "reason_code": "WEAK_OR_MISSING_EVIDENCE"
+    }
+  ]
+}

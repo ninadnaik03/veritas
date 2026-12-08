@@ -1,0 +1,9 @@
+{
+  "original_95pct": "Historical implementation revision unavailable; saved artifact only",
+  "confirmation_first_78_5pct": "Historical implementation revision unavailable; archived predictions and summary",
+  "confirmation_corrected_88_8pct": "Historical implementation revision unavailable; archived predictions and summary",
+  "hardening_93_5pct": {
+    "method": "SHA-256 over sorted src/veritas/*.py path and bytes",
+    "sha256": "bd05fd2e12b2042f87ce56d92f295cc181d7b3365fc3512521e3e3d341ca34f6"
+  }
+}

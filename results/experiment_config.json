@@ -1,0 +1,39 @@
+{
+  "dataset": "VERITAS-Bench synthetic v2",
+  "dataset_sha256": "f5f1ecb760118b28977e48246f7467b83d00499cafcdb2af5bc3b949f35c37d3",
+  "command": "uv run python -m veritas.benchmark",
+  "full_rerun_command": "uv run python -m veritas.benchmark --full-only",
+  "defaults": {
+    "top_k": 5,
+    "support_threshold": 0.72,
+    "contradict_threshold": 0.72,
+    "retrieval": "hybrid",
+    "use_rules": true,
+    "detect_conflicts": true
+  },
+  "seed": 17,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.14",
+  "models": {
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "nli_model": "cross-encoder/nli-deberta-v3-xsmall",
+    "nli_revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+    "labels": {
+      "contradiction": 0,
+      "entailment": 1,
+      "neutral": 2
+    },
+    "device": "cpu",
+    "threads": 2
+  },
+  "dependencies": {
+    "torch": "2.6.0",
+    "transformers": "4.51.3",
+    "sentence-transformers": "4.1.0",
+    "scikit-learn": "1.6.1",
+    "numpy": "2.2.5",
+    "fastapi": "0.115.12",
+    "pydantic": "2.11.4"
+  }
+}
