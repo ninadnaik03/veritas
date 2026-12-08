@@ -1,0 +1,5 @@
+*.pdf -text
+*.jpg -text
+*.jpeg -text
+*.png -text
+*.zip -text
