@@ -11,7 +11,7 @@ package = root / "submission/package/veritas"
 archive = root / "submission/VERITAS_Submission.zip"
 package.mkdir(parents=True, exist_ok=True)
 directories = ["src", "frontend", "datasets", "results", "reports", "tests", "scripts", "docs", ".github", "submission/screenshots"]
-singles = ["README.md", "LICENSE", "pyproject.toml", "uv.lock", "Makefile", "Dockerfile", "docker-compose.yml", ".env.example", ".gitignore", "submission/README.md"]
+singles = ["README.md", "LICENSE", "pyproject.toml", "uv.lock", "Makefile", "Dockerfile", "docker-compose.yml", ".env.example", ".gitignore", ".gitattributes", "submission/README.md"]
 files = [root / x for x in singles]
 for directory in directories:
     files += [p for p in (root / directory).rglob("*") if p.is_file()]
