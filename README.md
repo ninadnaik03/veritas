@@ -3,6 +3,10 @@
 **Deterministic Evidence-Grounded Verification of LLM Outputs**  
 Ninad Naik · independent applied AI engineering prototype
 
+[Project page and saved-prediction playground](https://ninadnaik.dev/veritas) · [Technical report](https://ninadnaik.dev/veritas/report.pdf) · [Evaluator summary](reports/Evaluator_Summary.md)
+
+![VERITAS benchmark interface](submission/screenshots/03-benchmark.jpg)
+
 VERITAS takes an LLM response and supplied source documents, extracts claims, retrieves evidence, and returns **SUPPORTED**, **CONTRADICTED**, or **INSUFFICIENT** with inspectable source spans. It checks claims against the supplied texts; it does not establish real-world truth.
 
 The repository contains **300 synthetic claims**: 30 development, 120 original test, and 150 additional test claims. On the original 120, a saved full-system run reached **95.0% macro F1** and **0/80 observed false supports**. On the additional set, its preserved first pass reached **78.5% macro F1**, an initial corrected run **88.8%** (17 errors), and a later hardening run **93.5%** (10 errors; **0/100 observed false supports**). The later runs reuse inspected data and are exploratory; zero observed false supports does not mean zero risk. All cases are author-created and lack independent annotation. See the [confirmation study](reports/Confirmation_Study.md) and [17-error audit](reports/Confirmation_Failure_Audit.md).
@@ -74,7 +78,7 @@ The original benchmark contains 150 synthetic claims in 50 grouped families: 30 
 
 Rule-based extraction can mishandle clauses, pronouns, negation scope, and complex syntax. Evidence may be incomplete, contradictory, or false. NLI can fail under domain shift or long passages. Retrieval misses can cause abstention or wrong verdicts. The current dataset has template leakage risk and weak coverage of paraphrase, multi-hop, and temporal ambiguity. Identical hashes indicate repeatability within a fixed environment; bitwise equivalence across hardware is not claimed.
 
-The PDF report is generated from the Markdown report. Docker configuration is supplied but has not been verified where Docker is unavailable. No public deployment or video is claimed.
+The PDF report is generated from the Markdown report. Docker configuration is supplied but has not been verified where Docker is unavailable. The public portfolio page replays saved predictions; it does not run live inference. Run the local FastAPI application above to verify arbitrary responses and documents.
 
 ## Layout
 
