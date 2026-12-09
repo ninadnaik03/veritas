@@ -19,6 +19,14 @@ dev = ["pytest==8.3.5", "httpx==0.28.1", "ruff==0.11.8"]
 [tool.hatch.build.targets.wheel]
 packages = ["src/veritas"]
 
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 markers = ["integration: downloads and runs pretrained models"]
