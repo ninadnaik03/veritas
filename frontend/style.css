@@ -286,12 +286,13 @@ main > .lead {
 }
 .grid {
   display: grid;
-  grid-template-columns: minmax(300px, 0.9fr) minmax(0, 1.1fr);
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   gap: 28px;
 }
+.grid > * { min-width: 0; }
 .stats {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   border-top: 1px solid #d8dddf;
   border-bottom: 1px solid #d8dddf;
   margin: 32px 0;
@@ -460,22 +461,22 @@ th {
   color: #756a3d;
 }
 .graph {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr));
   gap: 10px;
-  overflow: auto;
   padding: 16px;
   border: 1px solid #d8dddf;
 }
 .node {
   border: 1px solid #aeb8bc;
   padding: 12px;
-  min-width: 150px;
+  min-width: 0;
+  overflow-wrap: anywhere;
   background: #fff;
   font-size: 12px;
 }
 .arrow {
-  align-self: center;
-  color: #77918f;
+  display: none;
 }
 details {
   margin: 10px 0;
@@ -492,6 +493,9 @@ a {
   color: #273e4c;
 }
 @media (max-width: 1000px) {
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stat:nth-child(2) { border-right: 0; }
+  .stat:nth-child(n + 3) { border-top: 1px solid #d8dddf; }
   .hero {
     grid-template-columns: 1fr;
     min-height: 0;

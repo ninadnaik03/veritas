@@ -3,7 +3,7 @@
 **Deterministic Evidence-Grounded Verification of LLM Outputs**  
 Ninad Naik · independent applied AI engineering prototype
 
-[Project page and saved-prediction playground](https://ninadnaik.dev/veritas) · [Technical report](https://ninadnaik.dev/veritas/report.pdf) · [Evaluator summary](reports/Evaluator_Summary.md)
+[Project page and saved-prediction replay](https://ninadnaik.dev/veritas) · [Live online lab](https://veritas-live-ninadnaik03s-projects.vercel.app/) · [Technical report](https://ninadnaik.dev/veritas/report.pdf) · [Evaluator summary](reports/Evaluator_Summary.md)
 
 ![VERITAS benchmark interface](submission/screenshots/03-benchmark.jpg)
 
@@ -78,7 +78,7 @@ The original benchmark contains 150 synthetic claims in 50 grouped families: 30 
 
 Rule-based extraction can mishandle clauses, pronouns, negation scope, and complex syntax. Evidence may be incomplete, contradictory, or false. NLI can fail under domain shift or long passages. Retrieval misses can cause abstention or wrong verdicts. The current dataset has template leakage risk and weak coverage of paraphrase, multi-hop, and temporal ambiguity. Identical hashes indicate repeatability within a fixed environment; bitwise equivalence across hardware is not claimed.
 
-The PDF report is generated from the Markdown report. Docker configuration is supplied but has not been verified where Docker is unavailable. The public portfolio page replays saved predictions; it does not run live inference. Run the local FastAPI application above to verify arbitrary responses and documents.
+The PDF report is generated from the Markdown report. Docker configuration is supplied but has not been verified where Docker is unavailable. The portfolio page replays saved predictions; the separate live lab runs the same FastAPI verification engine on Vercel CPU functions. Cold starts may take longer. The local instructions above remain available for reproducibility.
 
 ## Layout
 
