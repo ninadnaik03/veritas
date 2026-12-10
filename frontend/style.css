@@ -23,14 +23,16 @@ button {
   cursor: pointer;
 }
 header {
-  min-height: 76px;
   padding: 0 max(4.8vw, 22px);
+  background: #fff;
+  border-bottom: 1px solid #dfe2e3;
+}
+.header-top {
+  min-height: 72px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 28px;
-  background: #fff;
-  border-bottom: 1px solid #dfe2e3;
+  gap: 20px;
 }
 header strong {
   font-size: 18px;
@@ -45,30 +47,40 @@ header small {
   color: #707982;
 }
 .return-project {
-  display: inline-block;
-  margin-top: 8px;
-  padding: 5px 8px;
-  border: 1px solid #cbd2d5;
-  color: #273e4c;
-  font-size: 11px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 9px 15px;
+  background: #17191d;
+  color: #fff;
+  font-size: 13px;
   font-weight: 700;
   text-decoration: none;
   white-space: nowrap;
 }
 .return-project:hover,
 .return-project:focus-visible {
-  background: #eef2f1;
+  background: #343941;
+  color: #fff;
   outline: 2px solid #7d9e9d;
   outline-offset: 2px;
 }
 nav {
-  height: 76px;
+  height: 50px;
   display: flex;
   align-items: stretch;
-  gap: 30px;
-  flex-wrap: wrap;
+  gap: clamp(18px, 2.4vw, 32px);
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  white-space: nowrap;
+  border-top: 1px solid #e7e9e9;
+  scrollbar-width: none;
+}
+nav::-webkit-scrollbar {
+  display: none;
 }
 nav button {
+  flex: none;
   border: 0;
   border-bottom: 2px solid transparent;
   background: none;
@@ -535,19 +547,11 @@ a {
 }
 @media (max-width: 700px) {
   header {
-    display: block;
-    padding-top: 17px;
+    padding: 0 18px;
   }
   nav {
-    height: auto;
     gap: 18px;
-    padding-top: 15px;
-    overflow: auto;
-    flex-wrap: nowrap;
-    white-space: nowrap;
-  }
-  nav button {
-    padding-bottom: 16px;
+    height: 46px;
   }
   .hero {
     padding: 60px 0 70px;
